@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de desarrollo web">
+    <title>Mi Portafolio | Desarrollador Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header role="banner">
+        <nav role="navigation" aria-label="Navegación principal">
+            <ul>
+                <li><a href="#about">Sobre Mí</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1>José Amaya</h1>
+            <p>Desarrollador Frontend</p>
+        </div>
+    </header>
+
+    <main role="main">
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">Sobre Mí</h2>
+            <div class="about-content">
+                <img src="profile.jpg" alt="José Amaya sonriendo" width="300" height="300">
+                <div class="about-text">
+                    <p>Soy un apasionado desarrollador frontend con 3 años de experiencia creando aplicaciones web responsivas, accesibles y fáciles de usar. Me especializo en HTML, CSS, JavaScript y React.</p>
+                    <p>Cuando no estoy programando, me gusta hacer ejercicio, leer y jugar video juegos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Mis Proyectos</h2>
+            <div class="projects-grid">
+                <article class="project-card" data-category="web">
+                    <figure>
+                        <img src="project1.jpg" alt="Dashboard de e-commerce" width="400" height="300">
+                        <figcaption>
+                            <h3>Tienda Online</h3>
+                            <p>Dashboard administrativo para tiendas online con analíticas en tiempo real.</p>
+                            <a href="#" class="project-link">Ver Proyecto</a>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article class="project-card" data-category="design">
+                    <figure>
+                        <img src="project2.jpg" alt="App de fitness" width="400" height="300">
+                        <figcaption>
+                            <h3>App de Fitness</h3>
+                            <p>Aplicación web progresiva para seguir entrenamientos y nutrición.</p>
+                            <a href="#" class="project-link">Ver Proyecto</a>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article class="project-card" data-category="mobile">
+                    <figure>
+                        <img src="project3.jpg" alt="Foro comunitario" width="400" height="300">
+                        <figcaption>
+                            <h3>Foro Comunitario</h3>
+                            <p>Plataforma de discusión con autenticación de usuarios.</p>
+                            <a href="#" class="project-link">Ver Proyecto</a>
+                        </figcaption>
+                    </figure>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Mis Habilidades</h2>
+            <div class="skills-container">
+                <div class="technical-skills">
+                    <h3>Técnicas</h3>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React.js</li>
+                        <li>Diseño Responsivo</li>
+                        <li>Accesibilidad Web</li>
+                        <li>Git</li>
+                    </ul>
+                </div>
+                <div class="soft-skills">
+                    <h3>Blandas</h3>
+                    <ul>
+                        <li>Resolución de Problemas</li>
+                        <li>Trabajo en Equipo</li>
+                        <li>Comunicación</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contacto</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="social-links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <img src="github-icon.svg" alt="" width="24" height="24">
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <img src="linkedin-icon.svg" alt="" width="24" height="24">
+            </a>
+        </div>
+        <p>&copy; 2023 José Amaya. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
